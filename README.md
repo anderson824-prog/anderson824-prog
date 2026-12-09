@@ -1,4 +1,4 @@
-# Hi, I'm Andrew Gabriel M. Arlegue 👋
+# Hi, I'm Andrew Gabriel M. Arlegue 
 
 ### Aspiring Junior Web Developer
 
@@ -18,7 +18,7 @@ These are suggested technologies for the projects below; adjust this list to mat
 
 ---
 
-## 💡 Project Ideas
+## Project Ideas
 
 These are project ideas—not completed projects yet. Build them, then replace each status with a link to your source code and, if deployed, its live demo.
 
@@ -42,7 +42,7 @@ A small application for recording expenses and showing totals by category, with 
 
 ---
 
-## 🎓 Learning & Participation
+## Learning & Participation
 
 - Participated in **“Cybersecurity Essentials: Protect Your Data. Secure Your Business.”**, a webinar organized by MV Consultancy, September 20, 2026.
 - Participated in **“Connected but Protected: Cybersecurity and Digital Security in the Internet of Things,”** an online webinar organized by Ethel Programming Computer Programming Services, September 26, 2026.
@@ -51,13 +51,13 @@ A small application for recording expenses and showing totals by category, with 
 
 ---
 
-## 📄 Resume
+## Resume
 
 My resume will be available here once I upload a copy to this repository: [View my resume](resume.pdf)
 
 ---
 
-## 📫 Contact
+## Contact
 
 I’m working toward a Junior Web Developer role and welcome opportunities to learn, collaborate, and build projects.
 
